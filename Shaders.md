@@ -1,5 +1,5 @@
 ## Built-in variables
-```ruby
+```c++
 "WorldViewProjMatrix",		// World * view * projection
 "ViewMatrix",			// Camera view matrix
 "ViewProjMatrix",		// View * projection
@@ -32,4 +32,12 @@
 "FogDensity",					
 "GlobalAmbient",		// Global ambient value of lighting
 "GlobalLightIntensity"		// Global intensity value of lighting
+```
+
+### Usage syntax
+`ParamNameAuto UserParamName Built-InName DefaultValue`
+### Example
+```c++
+ParamNameAuto wvp WorldViewProjMatrix 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0/
+ParamNameAuto ZNearZFar ZNearZFarFov 0.16/
 ```
